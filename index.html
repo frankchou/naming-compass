@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公司名稱試配 · 康熙筆畫 9劃 × 5劃 · AI 吉擇名</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="authOverlay">
+  <div id="authModal">
+    <div class="am-brand">命名羅盤</div>
+    <div class="am-title">公司名稱試配 · AI 吉擇名</div>
+    <p class="am-desc">請登入以使用系統，資料將同步至個人帳號。</p>
+    <button id="overlayLoginBtn" class="am-google-btn">
+      <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
+        <path d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" fill="#34A853"/>
+        <path d="M3.964 10.706A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.038l3.007-2.332z" fill="#FBBC05"/>
+        <path d="M9 3.583c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.962L3.964 7.294C4.672 5.163 6.656 3.583 9 3.583z" fill="#EA4335"/>
+      </svg>
+      使用 Google 帳號登入
+    </button>
+    <p class="am-note" id="authModalNote">各用戶資料相互隔離，安全同步儲存。</p>
+  </div>
+</div>
+<div class="app">
+
+  <!-- ===================== 左 60% ===================== -->
+  <div class="main">
+    <section class="half top">
+      <div class="topbar card">
+        <div class="combo-row">
+          <div class="slot"><span class="lab">9 劃</span><span id="show9" class="tile empty">？</span><button class="favbtn" id="fav9" title="收藏此 9劃字">★ 收藏</button></div>
+          <span class="eq">+</span>
+          <div class="slot"><span class="lab">5 劃</span><span id="show5" class="tile empty">？</span><button class="favbtn" id="fav5" title="收藏此 5劃字">★ 收藏</button></div>
+          <span class="eq">＝</span>
+          <div class="fullname" id="fullname"><span class="ph">選好 9劃 + 5劃 + 公司類別…</span></div>
+          <button class="spk" id="speakCn" title="朗讀中文名稱">🔊</button>
+          <select class="vsel" id="cnVoice" title="中文語音"></select>
+          <button class="mini" id="resetTop">清除</button>
+        </div>
+        <div class="suffix-row"><span class="sfx-lab">公司類別</span><div class="pills" id="cnPills"></div></div>
+      </div>
+      <div class="body">
+        <div class="col card">
+          <div class="col-head">
+            <div class="ch-title"><b>康熙 9 劃</b><span id="cnt9"></span>
+              <button class="spk-toggle on" id="spk9">🔊 點字發音</button>
+              <div class="legend"><span><i class="dot wood"></i>木</span><span><i class="dot fire"></i>火</span>
+                <span><i class="dot earth"></i>土</span><span><i class="dot metal"></i>金</span><span><i class="dot water"></i>水</span></div></div>
+            <div class="search"><div class="box"><span class="ico">🔍</span>
+              <input type="text" id="search9" placeholder="輸入字搜尋,找到自動捲動…"></div><span class="hit-count" id="hit9"></span></div>
+            <div class="fav-row"><button class="fav-toggle" id="favToggle9">★ 只看喜好</button><div class="fav-strip" id="favStrip9"></div></div>
+          </div>
+          <div class="grid" id="grid9"></div>
+        </div>
+        <div class="col card">
+          <div class="col-head">
+            <div class="ch-title"><b>康熙 5 劃</b><span id="cnt5"></span>
+              <button class="spk-toggle on" id="spk5">🔊 點字發音</button>
+              <div class="legend"><span><i class="dot wood"></i>木</span><span><i class="dot fire"></i>火</span>
+                <span><i class="dot earth"></i>土</span><span><i class="dot metal"></i>金</span><span><i class="dot water"></i>水</span></div></div>
+            <div class="search"><div class="box"><span class="ico">🔍</span>
+              <input type="text" id="search5" placeholder="輸入字搜尋,找到自動捲動…"></div><span class="hit-count" id="hit5"></span></div>
+            <div class="fav-row"><button class="fav-toggle" id="favToggle5">★ 只看喜好</button><div class="fav-strip" id="favStrip5"></div></div>
+          </div>
+          <div class="grid" id="grid5"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="half bottom">
+      <div class="enbar card">
+        <div class="seqfield"><input id="enInput" class="seqinput" type="text" placeholder="點此用鍵盤輸入英文(Enter 加入紀錄)…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" lang="en"><span class="sfxchip" id="enSfxChip"></span></div>
+        <button class="spk" id="speakEn" title="朗讀英文名稱">🔊</button>
+        <select class="vsel" id="enVoice" title="英文語音"></select>
+      </div>
+      <div class="letters-wrap card">
+        <div class="controls">
+          <button class="ctrl case" id="caseBtn">小寫 abc<span class="hint">切換</span></button>
+          <button class="ctrl" id="backBtn">⌫ 退格</button>
+          <button class="ctrl" id="clearBtn">清除</button>
+          <button class="ctrl commit" id="commitBtn" title="Enter 也可">↵ 加入紀錄</button>
+        </div>
+        <div class="suffix-row"><span class="sfx-lab">英文後綴</span><div class="pills" id="enPills"></div></div>
+        <div class="letters" id="letters"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===================== 中 20% 歷史 ===================== -->
+  <aside class="history">
+    <div class="blk cn card">
+      <div class="blk-head"><span class="t">中文紀錄</span><span class="c" id="cnCount">0</span><button class="clr" id="cnClear">清空</button></div>
+      <div class="hist-list" id="cnList"></div>
+    </div>
+    <div class="blk en card">
+      <div class="blk-head"><span class="t">英文紀錄</span><span class="c" id="enCount">0</span><button class="clr" id="enClear">清空</button></div>
+      <div class="hist-list" id="enList"></div>
+    </div>
+  </aside>
+
+  <!-- ===================== 右 20% 創辦人 / AI ===================== -->
+  <aside class="founder">
+    <div class="founder-card card">
+      <div class="blk-head">
+        <span class="t">創辦人資料 · AI 吉擇名</span>
+        <span class="auth-name" id="authName"></span>
+        <button class="auth-logout" id="authLogout" style="display:none">登出</button>
+      </div>
+      <div class="f-body">
+        <div class="f-label">創辦結構</div>
+        <div class="f-structure">
+          <button class="pill sel" data-st="co">共同創辦</button>
+          <button class="pill" data-st="primary">有主要創辦人</button>
+        </div>
+        <div class="f-label">創辦人(可多筆)</div>
+        <div class="f-hint">每位可標記角色與「登記者(負責人)」。公司命名以登記者八字喜用為主。</div>
+        <div id="founderList" style="display:flex; flex-direction:column; gap:9px;"></div>
+        <button class="addf" id="addFounder">＋ 新增創辦人</button>
+        <div class="f-label">分析派系(可多選)</div>
+        <div class="schools" id="schoolBox">
+          <label><input type="checkbox" value="姓名學" checked>姓名學</label>
+          <label><input type="checkbox" value="紫微" checked>紫微</label>
+          <label><input type="checkbox" value="八字" checked>八字</label>
+          <label><input type="checkbox" value="占星" checked>占星</label>
+          <label><input type="checkbox" value="易經" checked>易經</label>
+        </div>
+        <button class="f-btn" id="aiBtn">✦ AI 多派吉擇名推薦</button>
+        <div class="school-pills" id="schoolPills"></div>
+        <div class="f-reason" id="aiReason" style="display:none;"></div>
+        <div class="io-row"><button class="io-btn" id="exportBtn">⬇ 匯出 JSON</button><button class="io-btn" id="importBtn">⬆ 匯入 JSON</button><input type="file" id="importFile" accept="application/json" style="display:none"></div>
+      </div>
+    </div>
+  </aside>
+</div>
+<div class="ime-warn" id="imeWarn"><span>⚠ 偵測到中文輸入法,請切換成「英文」輸入法再輸入英文名稱</span><button id="imeWarnClose">知道了</button></div>
+<div class="copied" id="toast">已複製</div>
+
+<!-- Firebase compat SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+<!-- 本機開發：firebase-config.js 需自行建立（勿提交 git） -->
+<!-- 上 Vercel 後：在 Vercel 環境變數設定，再由 serverless function 注入或直接掛載同一檔 -->
+<script src="firebase-config.js" onerror="console.info('firebase-config.js 未載入，略過 Firebase')"></script>
+<script src="js/firebase.js"></script>
+
+<!-- 第三方命理庫 -->
+<script src="libs/lunar.js"></script>
+<script src="libs/astronomy.js"></script>
+<script src="libs/iztro.js"></script>
+
+<!-- 主程式 -->
+<script src="js/main.js"></script>
+</body>
+</html>
